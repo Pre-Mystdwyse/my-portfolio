@@ -1,1 +1,1 @@
-export { RootLayout, metadata } from './RootLayout';
+export { RootLayout, generateMetadata, generateStaticParams } from './RootLayout';
