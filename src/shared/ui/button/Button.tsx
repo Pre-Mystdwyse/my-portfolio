@@ -1,6 +1,6 @@
 import { cn } from "@/shared/lib";
 import type { ComponentProps } from "react";
-import Link from "next/link";
+import { Link } from "@/shared/i18n";
 
 type ButtonVariants = "primary" | "secondary";
 

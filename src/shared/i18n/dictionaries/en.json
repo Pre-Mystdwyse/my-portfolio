@@ -1,0 +1,10 @@
+{
+  "Metadata": {
+    "title": "Portfolio | Frontend Developer",
+    "description": "Personal portfolio built with Next.js and FSD"
+  },
+  "HomePage": {
+    "title": "Hello, world!",
+    "subtitle": "Testing i18n setup"
+  }
+}

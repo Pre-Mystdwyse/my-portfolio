@@ -8,5 +8,5 @@
 }
 
 @theme inline {
-  --font-cascadia: var(--font-cascadia), monospace;
+  --font-cascadia: var(--font-cascadia-next), monospace;
 }
